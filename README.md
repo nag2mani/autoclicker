@@ -3,9 +3,9 @@
 Auto Clicker is a Flutter-based tool that enables automated screen interactions using Android's Accessibility Service. The app provides a simple interface for automated clicking and swiping with customizable intervals and repeat counts.
 
 <div style="display: flex; gap: 10px; justify-content: space-between;">
-  <img src="https://github.com/user-attachments/assets/563a4e49-c3f0-43fa-8f44-30f01f56b784" width="33%" />
+  <img src="https://github.com/user-attachments/assets/563a4e49-c3f0-43fa-8f44-30f01f56b784" width="32%" />
   <img src="https://github.com/user-attachments/assets/46dd3272-ce64-4992-8d1d-cdb7988ff80d" width="33%" />
-  <img src="https://github.com/user-attachments/assets/252a344b-53c0-4371-bf10-cd76d44c4073" width="33%" />
+  <img src="https://github.com/user-attachments/assets/252a344b-53c0-4371-bf10-cd76d44c4073" width="32%" />
 </div>
 
 ## Features
